@@ -1,9 +1,10 @@
 # frozen_string_literal: true
 
-require "milight/v6/command"
-require "milight/v6/discover"
 require "milight/v6/all"
 require "milight/v6/bridge"
+require "milight/v6/command"
+require "milight/v6/discover"
+require "milight/v6/socket"
 require "milight/v6/zone"
 
 module Milight
